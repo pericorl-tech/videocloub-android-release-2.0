@@ -1,21 +1,19 @@
-# VideoCloub Android 2.0.3
+# VideoCloub Android 2.0.5
 
-[Publicación oficial y archivos de la versión 2.0.3](https://github.com/pericorl-tech/videocloub-android-release-2.0/releases/tag/v2.0.3)
+[Publicación oficial y archivos de la versión 2.0.5](https://github.com/pericorl-tech/videocloub-android-release-2.0/releases/tag/v2.0.5)
 
-[**Descargar VideoCloub para Android**](https://github.com/pericorl-tech/videocloub-android-release-2.0/releases/download/v2.0.3/VideoCloub-2.0.3-android.apk) · [Descarga alternativa](https://app.videocloub.com/videocloub.apk)
+[**Descargar VideoCloub para Android**](https://github.com/pericorl-tech/videocloub-android-release-2.0/releases/download/v2.0.5/VideoCloub-2.0.5-android.apk) · [Descarga alternativa](https://app.videocloub.com/videocloub.apk)
 
-## Novedades de la compilación 17
+## Android 2.0.5 · APK 19
 
-- La aplicación busca el servidor en la red de casa y comprueba la conexión al volver desde otra aplicación.
-- Durante la reproducción, abre el engranaje y elige **Al cambiar de aplicación → Seguir en ventana flotante** para continuar viendo el vídeo en equipos compatibles.
-- Core 2.0.3 puede ofrecer la APK firmada al conectar, incluso cuando conserva una versión anterior en su caché. Los cambios de red pueden causar una breve pausa.
+Al pasar de la wifi de casa a datos móviles o al volver, la aplicación conserva el reproductor mientras comprueba la conexión, el perfil y el acceso al vídeo. Si ya hay vídeo cargado puede aprovecharlo durante unos segundos. En HLS puede producirse una pausa al abrir la nueva sesión.
 
-## Cómo actualizar
+### Actualizar
 
-Conecta al servidor y deja la aplicación abierta sin reproducir vídeo. Si el servidor permite la actualización en la red actual, VideoCloub prepara la descarga. Android puede pedir permiso para instalar y cerrar la aplicación al actualizar. Vuelve a abrirla y comprueba que aparece **2.0.3 (17)** en los ajustes de Android.
+Conéctate al Core y deja VideoCloub en primer plano sin reproducir vídeo. Si las actualizaciones están activadas, acepta la instalación y vuelve a abrir la aplicación. En los ajustes de Android debe figurar **2.0.5 (19)**.
 
-Para actualizar a mano, instala la APK sobre la versión anterior sin borrar los datos. Mantiene el identificador `com.videocloub.piloto` y el certificado de las compilaciones 15 y 16. Requiere Android 9 o posterior, un WebView actualizado y arquitectura `arm64-v8a` o `x86_64`.
+Para actualizar a mano instala la APK sobre la versión anterior sin borrar datos. Conserva la firma y el identificador de la APK 17 y la 18 privada. Requiere Android 9 o posterior, WebView actualizado y arquitectura arm64-v8a o x86_64. Mantén Play Protect activo.
+
+Los manifiestos firmados son para el actualizador. Para instalar en el teléfono basta la APK.
 
 [Manual de Android](https://videocloub.com/docs/manual/#5-instalar-la-apk-de-android) · [Vincular el hogar](https://videocloub.com/docs/instalacion/#vincular-android)
-
-Los archivos `stable.json` e `interface.json` contienen los metadatos firmados del canal estable. Para instalar en el teléfono basta la APK.
